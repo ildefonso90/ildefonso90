@@ -118,9 +118,6 @@ My engineering approach bridges system-level work with application architecture.
 
 <br /><br />
 <br /><br />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ildefonso90&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" width="100%" style="max-width:450px;" />
-
 </div>
 
 ---
